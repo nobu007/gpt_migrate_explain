@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "languages": [
+    {
+      "name": "python",
+      "package_manager": "uv",
+      "markers": [
+        "poetry.lock",
+        "pyproject.toml"
+      ]
+    }
+  ],
+  "generated": {
+    "by": "repo-env-scan/v1",
+    "at": "2026-12-02",
+    "evidence": [
+      "poetry.lock",
+      "pyproject.toml"
+    ]
+  }
+}
